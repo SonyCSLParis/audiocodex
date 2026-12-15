@@ -3,10 +3,10 @@
 # AudioCodex
 
 **AudioCodex** is a streaming autoencoder for 44.1/48 kHz stereo audio (music, speech and general sounds).
-Every **4096 samples** become **one latent vector** with 256 channels (32× compression, ~11.7 latents per second at 48 kHz).
+It encodes compressed **latent vectors** at ~10 latents per second.
 
-* **Streaming**: the encoder is causal with no lookahead, and both encoder and decoder run faster than real time on a GPU.
-* **Generative decoding**: a flow-matching decoder produces high-quality audio in 2 steps.
+* **Streaming**: the encoder is causal with no lookahead, and both encoder and decoder run faster than real time on a consumer GPU.
+* **Generative decoding**: a flow-matching decoder produces high-quality audio in 1 or 2 steps.
 * **Well-behaved latents**: each latent vector has unit RMS, ideal for downstream generative models.
 
 📄 Paper: [AudioCodex: Streaming Autoencoders for Live Audio](https://arxiv.org/abs/2611.12375) (ISMIR 2026)
