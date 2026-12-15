@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "audiocodex"
+version = "0.1.0"
+description = "Streaming audio autoencoder for 44.1/48 kHz stereo audio"
+readme = "README.md"
+license = "CC-BY-NC-4.0"
+license-files = ["LICENSE"]
+authors = [{ name = "Sony Computer Science Laboratories Paris", email = "music@csl.sony.fr" }]
+requires-python = ">=3.9"
+dependencies = [
+    "torch>=2.4",
+    "numpy",
+    "soundfile",
+    "safetensors",
+    "huggingface_hub",
+]
+keywords = ["audio", "music", "speech", "autoencoder", "codec", "streaming", "latent", "generative"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Topic :: Multimedia :: Sound/Audio",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+
+[project.urls]
+Homepage = "https://github.com/SonyCSLParis/audiocodex"
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[tool.setuptools]
+packages = ["audiocodex"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
