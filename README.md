@@ -1,4 +1,4 @@
-![AudioCodex](audiocodex.png)
+![AudioCodex](audiocodex_logo.png)
 
 # AudioCodex
 
