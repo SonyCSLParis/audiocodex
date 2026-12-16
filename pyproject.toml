@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "audiocodex"
-version = "0.1.0"
+dynamic = ["version"]
 description = "Streaming audio autoencoder for 44.1/48 kHz stereo audio"
 readme = "README.md"
 license = "CC-BY-NC-4.0"
@@ -20,19 +20,31 @@ dependencies = [
 ]
 keywords = ["audio", "music", "speech", "autoencoder", "codec", "streaming", "latent", "generative"]
 classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Science/Research",
+    "Intended Audience :: Developers",
+    "Operating System :: OS Independent",
     "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
     "Topic :: Multimedia :: Sound/Audio",
     "Topic :: Scientific/Engineering :: Artificial Intelligence",
 ]
 
 [project.urls]
 Homepage = "https://github.com/SonyCSLParis/audiocodex"
+Repository = "https://github.com/SonyCSLParis/audiocodex"
+Issues = "https://github.com/SonyCSLParis/audiocodex/issues"
+Paper = "https://arxiv.org/abs/2611.12375"
+Weights = "https://huggingface.co/SonyCSLParis/audiocodex"
 
 [project.optional-dependencies]
 test = ["pytest"]
 
 [tool.setuptools]
 packages = ["audiocodex"]
+
+[tool.setuptools.dynamic]
+version = { attr = "audiocodex.__version__" }
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]

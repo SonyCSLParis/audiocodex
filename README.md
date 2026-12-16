@@ -1,4 +1,4 @@
-![AudioCodex](audiocodex_logo.png)
+![AudioCodex](https://raw.githubusercontent.com/SonyCSLParis/audiocodex/main/audiocodex_logo.png)
 
 # AudioCodex
 
@@ -14,7 +14,7 @@ It encodes compressed **latent vectors** at ~10 latents per second.
 ## Installation
 
 ```bash
-pip install git+https://github.com/SonyCSLParis/audiocodex
+pip install audiocodex
 ```
 
 The weights are downloaded from Hugging Face on first use.
